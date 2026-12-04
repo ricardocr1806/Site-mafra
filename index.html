@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mafra Acabamentos</title>
+<meta name="description" content="Mafra Acabamentos: paredes de drywall, forros com sanca, reparos em gesso e drywall, fachadas em Glasroc X, piso laminado e piso vinílico. Prazo por escrito e execução do jeito certo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  empresa de obra séria: segura, técnica, sem enfeite
+   IDEA   a prancha do projeto que vira ambiente pronto, etapa por etapa, com o nível a laser
+   PICTURE o cômodo desenhado em linhas de projeto que ganha estrutura, placas, forro e piso conforme a pessoa rola
+   COLOUR azul-marinho da marca, branco gesso frio, cinza concreto, vermelho do laser só nas marcações
+   TYPE   Montserrat (letra do logo) nos títulos, Barlow no texto, Barlow Condensed nas anotações técnicas
+   LAYOUT topo marinho com a prancha grudada na tela; depois catálogo à esquerda e comparador à direita; no celular tudo em uma coluna */
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B1322);--gs:light-dark(#F3F5F7,#101B2E);--card:light-dark(#FFFFFF,#15223B);--ink:light-dark(#0F1B2E,#E7ECF3);--mut:light-dark(#4A5466,#AAB5C5);--line:light-dark(#DCE0E5,#26344D);--hd:light-dark(#13294B,#CBD8EC);--nv:#13294B;--nv2:#0C1B33;--bp:#9DB4D8;--laser:#E4472D;--wa:#0F7D43}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Barlow,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px);color:var(--hd)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.lead{font-size:19px;color:var(--mut);max-width:58ch}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:6px;font:600 16px/1 Montserrat,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--laser);outline-offset:3px}
+.btn.g{background:var(--wa);color:#fff}
+.btn.g:hover{background:#0B6837}
+.btn.o{border-color:rgba(255,255,255,.45);color:#fff;background:none}
+.btn.o:hover{border-color:#fff}
+.btn.n{background:var(--nv);color:#fff}
+.btn.n:hover{background:#1C3A68}
+.btn.sm{min-height:44px;padding:0 16px;font-size:15px}
+.btn svg{width:20px;height:20px;flex:none}
+.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600}
+/* header */
+.hd{position:sticky;top:0;z-index:20;background:var(--nv);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.hdin{display:flex;align-items:center;gap:20px;min-height:72px;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo svg{width:52px;height:27px;flex:none}
+.logo b{display:block;font:700 19px/1 Montserrat,sans-serif;letter-spacing:.02em}
+.logo span{display:block;font:500 10.5px/1 Montserrat,sans-serif;letter-spacing:.24em;margin-top:4px}
+.nav{display:flex;gap:2px}
+.nav a{white-space:nowrap;padding:12px 9px;text-decoration:none;font:500 15px/1 Montserrat,sans-serif;color:#D5DEEB;border-radius:6px}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.mn{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;border-radius:6px;cursor:pointer}
+/* hero + obra */
+.hero{background:var(--nv);color:#fff;position:relative;padding:clamp(36px,5vw,64px) max(5vw,16px) 8px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.hero h1{font-size:clamp(36px,5vw,60px);color:#fff}
+.hero p{color:#C9D4E4;font-size:19px}
+.hcta{background:var(--nv);padding:8px max(5vw,16px) clamp(48px,6vw,80px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.obra{background:var(--nv);color:#fff;height:440vh;position:relative}
+.obra.static{height:auto}
+.stick{position:sticky;top:72px;display:grid;grid-template-columns:minmax(250px,330px) minmax(0,1fr);gap:24px 48px;align-items:start;align-content:start;padding:28px max(5vw,16px) 24px;max-width:calc(1240px + 10vw);margin:0 auto}
+.obra.static .stick{position:static;height:auto}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.steps li{padding:12px 0 12px 44px;position:relative;color:#9FB0C8;transition:color .3s}
+.steps li::before{content:"";position:absolute;left:3px;top:15px;width:24px;height:24px;border:1.5px solid #5D7499;border-radius:3px;transform:rotate(45deg);transition:background .3s,border-color .3s}
+.steps li::after{content:attr(data-n);position:absolute;left:0;top:15px;width:30px;height:24px;display:grid;place-items:center;font:600 15px/1 "Barlow Condensed",sans-serif}
+.steps li b{display:block;font:600 18px/1.25 Montserrat,sans-serif;color:inherit}
+.steps li span{display:block;font-size:16px;line-height:1.45;margin-top:4px;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+.steps li.on{color:#fff}
+.steps li.on::before{background:var(--laser);border-color:var(--laser)}
+.steps li.on span{max-height:120px;opacity:1;color:#D5DEEB}
+.obra.static .steps li{color:#fff}
+.obra.static .steps li span{max-height:none;opacity:1}
+.hint{font:500 15px/1.3 "Barlow Condensed",sans-serif;color:#9FB0C8;margin-top:14px}
+.stage{width:100%;max-width:calc((100svh - 140px)*1.739);aspect-ratio:800/460;justify-self:center;position:relative}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.ot{font:700 clamp(22px,2.4vw,30px)/1.1 Montserrat,sans-serif;letter-spacing:-.02em;color:#fff;margin-bottom:22px;text-wrap:balance}
+.hint{display:flex;align-items:center;gap:6px}
+.hint svg{animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.fab{transition:opacity .35s,transform .35s}
+.fab.hid{opacity:0;transform:translateY(24px);pointer-events:none}
+.hdin .btn.sm{transition:opacity .35s}
+.hdin .btn.sm.hid{opacity:0;pointer-events:none}
+#bd .L{opacity:0;transition:opacity .5s}
+#bd .L.on{opacity:1}
+#bd .st{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 100%;transition:transform .55s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*45ms)}
+#bd .L.on .st{transform:none}
+#bd .pl{opacity:0;transform:translateY(-14px);transition:opacity .4s,transform .5s;transition-delay:calc(var(--i)*70ms)}
+#bd .L.on .pl{opacity:1;transform:none}
+#bd .pk{opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s;transition-delay:calc(var(--i)*35ms)}
+#bd .L.on .pk{opacity:1;transform:none}
+#bd .dw{stroke-dasharray:1;stroke-dashoffset:1;animation:dw 1.8s ease-out .2s forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+@keyframes op{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+#bd text{font:600 15px "Barlow Condensed",sans-serif;fill:#fff}
+/* serviços */
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:40px;align-items:start}
+.svl{display:grid;border-top:1px solid var(--line);overflow-anchor:none}
+.svc{display:grid;grid-template-columns:22px minmax(0,1fr) 44px;align-items:start;gap:4px 14px;text-align:left;padding:20px 8px 20px 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background .2s}
+.svc:hover{background:var(--gs)}
+.svc::before{content:"";width:11px;height:11px;margin:8px 0 0 5px;border:2px solid var(--mut);transform:rotate(45deg);grid-row:span 2}
+.svc .t{font:600 20px/1.25 Montserrat,sans-serif;color:var(--hd)}
+.svc .d{font-size:16px;color:var(--mut);line-height:1.5}
+.svc[aria-selected=true]{background:var(--gs)}
+.svc[aria-selected=true]::before{background:var(--laser);border-color:var(--laser)}
+.svc::before{grid-row:span 3}
+.svc .t,.svc .d,.svc .vl{grid-column:2}
+.op{grid-column:3;grid-row:1/span 3;align-self:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--hd);transition:transform .3s,background .3s,color .3s,border-color .3s}
+.svc:hover .op{border-color:var(--hd)}
+.svc[aria-selected=true] .op{background:var(--nv);border-color:var(--nv);color:#fff}
+.vl{font:600 15px/1.3 Montserrat,sans-serif;color:var(--hd);margin-top:6px;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.vl .v2{display:none}
+.svc[aria-selected=true] .vl{text-decoration:none;color:var(--laser)}
+.svc[aria-selected=true] .vl .v1{display:none}
+.svc[aria-selected=true] .vl .v2{display:inline}
+.svh{font-size:15px;color:var(--mut);margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.svh svg{flex:none;color:var(--laser)}
+.panel{position:sticky;top:96px;display:grid;gap:20px}
+.cmp{position:relative;aspect-ratio:800/460;overflow:hidden;border-radius:10px;background:#2D394B;--x:50%;user-select:none}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%}
+.cmp .d{clip-path:inset(0 0 0 var(--x))}
+.laser{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:var(--laser);box-shadow:0 0 14px 2px rgba(228,71,45,.6);pointer-events:none}
+.tag{position:absolute;top:12px;padding:6px 10px;border-radius:4px;background:rgba(12,27,51,.85);color:#fff;font:600 14px/1 "Barlow Condensed",sans-serif;pointer-events:none}
+.ta{left:12px}.td{right:12px}
+.tn{top:auto;bottom:12px;left:12px;font:600 15px/1 Montserrat,sans-serif;padding:9px 12px;background:rgba(19,41,75,.92)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.hdl{position:absolute;top:50%;left:var(--x);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.3);display:grid;place-items:center;pointer-events:none;color:var(--nv)}
+.cmp:has(input:focus-visible) .hdl{outline:3px solid var(--laser);outline-offset:3px}
+.inc h3{color:var(--hd);margin-bottom:10px}
+.inc ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 24px}
+.inc li{font-size:16px;padding-left:18px;position:relative;color:var(--ink)}
+.inc li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:var(--hd);transform:rotate(45deg)}
+.note{font-size:14px;color:var(--mut)}
+.gs{background:var(--gs)}
+/* do jeito certo: sempre claro, papel quadriculado de obra */
+.jc{background-color:#FFFFFF;color:#0F1B2E;background-image:linear-gradient(#E8EDF4 1px,transparent 1px),linear-gradient(90deg,#E8EDF4 1px,transparent 1px);background-size:28px 28px;background-position:-1px -1px;position:relative;overflow:hidden;color-scheme:light}
+.jc .wrap{position:relative}
+.jc h2{color:#13294B}
+.jc .lead{color:#4A5466;margin-bottom:18px}
+.bgd{position:absolute;right:-60px;top:-10px;width:min(620px,62vw);opacity:.07;pointer-events:none}
+.sw{display:inline-grid;grid-template-columns:1fr 1fr;background:#EDF1F6;border:1px solid #D5DCE6;border-radius:8px;padding:4px;position:relative}
+.sw::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:6px;background:#fff;box-shadow:0 1px 4px rgba(15,27,46,.18);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.jc.ok .sw::before{transform:translateX(100%)}
+.sw button{position:relative;min-height:44px;padding:0 16px;border:0;background:none;font:600 15px/1.1 Montserrat,sans-serif;color:#5A6577;cursor:pointer;border-radius:6px}
+.sw button[aria-pressed=true]{color:#13294B}
+.pcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{background:#fff;border:1px solid #D5DCE6;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.swh{display:none;font-size:14px;color:#4A5466;margin:-8px 0 14px}
+.pc .art{position:relative;aspect-ratio:200/110;background:#F4F7FB;border-bottom:1px solid #E3E8EF}
+.pc .art svg{position:absolute;inset:0;width:100%;height:100%}
+.pc .w,.pc .r{transition:opacity .45s ease;transition-delay:calc(var(--i,0)*110ms)}
+.pc .r{opacity:0}
+.jc.ok .pc .w{opacity:0}
+.jc.ok .pc .r{opacity:1}
+.pc .tx{display:grid;padding:20px 22px 24px}
+.pc .tx>div{grid-area:1/1}
+.pc h3{font-size:19px;margin-bottom:6px}
+.pc .tx .w h3{color:#B3301B}
+.pc .tx .r h3{color:#0B6837}
+.pc p{font-size:16px;color:#4A5466}
+.pc.cta{background:#13294B;border-color:#13294B;padding:28px;gap:14px;justify-content:center;align-items:flex-start}
+.pc.cta h3{color:#fff;font-size:24px}
+.pc.cta p{color:#C9D4E4}
+/* faixa de botão, problemas, soluções, por que */
+.cr{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:36px}
+.cr span{font-size:16px;color:var(--mut)}
+.hcta .cr span,.nvb .cr span{color:#C3CEDF}
+.hcta{background:var(--nv);color:#fff;padding:8px max(5vw,16px) clamp(56px,7vw,88px)}
+.hcg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center;border-top:1px solid rgba(255,255,255,.14);padding-top:40px}
+.hcg h2{color:#fff;font-size:clamp(26px,2.8vw,36px)}
+.hcg .cr{margin-top:20px}
+.sel{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden}
+.sel li{display:flex;align-items:center;gap:14px;padding:20px;background:var(--nv);font:600 16px/1.25 Montserrat,sans-serif;color:#fff}
+.sel svg{width:32px;height:32px;flex:none;color:#9DB4D8}
+.loc{display:flex;align-items:center;gap:8px;font:600 16px/1.3 Montserrat,sans-serif;color:#C9D4E4;margin-bottom:16px}
+.loc svg{color:var(--laser);flex:none}
+.prb{padding-block:clamp(48px,5vw,72px)}
+.prg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr) minmax(0,1fr);gap:24px 32px;align-items:stretch}
+.prg h2{font-size:clamp(28px,3vw,38px);align-self:center}
+.prl{list-style:none;margin:0;padding:22px 24px;display:grid;gap:14px;align-content:center;background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative}
+.prl::after{content:"";position:absolute;right:-24px;top:50%;width:14px;height:14px;margin-top:-7px;border-right:3px solid var(--laser);border-top:3px solid var(--laser);transform:rotate(45deg)}
+.prl li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.4;color:var(--ink)}
+.prl li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:#D93A22 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7 7l8 8M15 7l-8 8' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.prs{background:var(--card);border:1.5px solid #0F7D43;border-radius:12px;padding:24px;display:grid;gap:10px;align-content:center}
+.prs h3{display:flex;align-items:center;gap:10px;color:var(--hd);font-size:21px}
+.prs p{font-size:16px;color:var(--mut)}
+.sols{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(2,minmax(0,1fr));grid-template-rows:auto auto;gap:16px}
+.sol{position:relative;display:block;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;background:#0C1B33;min-height:240px;isolation:isolate}
+.sol.big{grid-row:span 2;min-height:496px}
+.sol img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sol::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,27,51,0) 30%,rgba(12,27,51,.92) 78%)}
+.sol:hover img{transform:scale(1.04)}
+.sc{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px;align-items:flex-start;padding:20px}
+.si{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
+.si svg{width:22px;height:22px;color:#fff}
+.sol b{display:block;font:600 19px/1.25 Montserrat,sans-serif}
+.sol small{display:block;font-size:15px;line-height:1.45;color:#D5DEEB;margin-top:4px}
+.sol.big b{font-size:24px}
+.sol.big small{font-size:16px}
+.sn{color:#9FB0C8;margin-top:14px}
+.whyg{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:24px 48px;align-items:center}
+.whyg h2{font-size:clamp(28px,3vw,38px)}
+.why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.why li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;font:600 16px/1.25 Montserrat,sans-serif;color:var(--hd);padding:4px 10px}
+.why li+li{border-left:1px solid var(--line)}
+.why svg{width:38px;height:38px;color:var(--laser)}
+#por-que{padding-block:clamp(44px,5vw,64px)}
+#por-que .cr{margin-top:28px}
+/* serviços realizados */
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.flt button{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 16px/1 Barlow,sans-serif;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--nv);border-color:var(--nv);color:#fff}
+.gv{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:0;background:var(--nv);border-radius:14px;overflow:hidden}
+.gbig{position:relative;display:block;width:100%;aspect-ratio:16/10.5;padding:0;border:0;background:#0C1B33;cursor:zoom-in}
+.gbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .3s}
+.gbig img.fd{opacity:0}
+.gz{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:6px;padding:8px 12px;border-radius:6px;background:rgba(12,27,51,.85);color:#fff;font:600 14px/1 Montserrat,sans-serif}
+.ginfo{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px;color:#fff;justify-content:center}
+.gc{font:600 16px/1 "Barlow Condensed",sans-serif;color:#9FB0C8}
+.ginfo h3{font-size:clamp(22px,2.2vw,28px);color:#fff}
+.gd{font-size:17px;color:#C9D4E4;min-height:3.2em}
+.gnav{display:flex;gap:10px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
+.gnav button:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.ginfo .btn{align-self:flex-start;margin-top:6px}
+.gth{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:14px}
+.gth button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#0C1B33;cursor:pointer;aspect-ratio:16/10;opacity:.6;transition:opacity .2s,border-color .2s}
+.gth button:hover{opacity:.9}
+.gth button[aria-current=true]{opacity:1;border-color:var(--laser)}
+.gth img{width:100%;height:100%;object-fit:cover;display:block}
+.lb{border:0;padding:0;background:rgba(6,12,24,.94);max-width:100vw;max-height:100vh;width:100vw;height:100vh;color:#fff}
+.lb::backdrop{background:rgba(6,12,24,.92)}
+.lb figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:56px 64px 24px;gap:14px}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+.lb figcaption{font-size:17px;color:#D5DEEB;text-align:center;max-width:70ch}
+.lb figcaption b{display:block;font:600 19px/1.3 Montserrat,sans-serif;color:#fff}
+.lbx,.lbn{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(12,27,51,.8);color:#fff;display:grid;place-items:center;cursor:pointer}
+.lbx{top:12px;right:12px}
+.lbn{top:50%;margin-top:-24px}
+.lbp{left:10px}.lbr{right:10px}
+/* carrossel com destaque no centro */
+.car{position:relative;margin-top:8px}
+.cv{position:relative;overflow:hidden;padding-block:28px;touch-action:pan-y;user-select:none}
+.cs{position:absolute;left:0;top:28px;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s,filter .7s;will-change:transform;cursor:pointer}
+.cs.on{cursor:default}
+.cs:not(.on){filter:saturate(.7)}
+.cctl{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:6px}
+.cbt{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--hd);display:grid;place-items:center;cursor:pointer}
+.cbt:hover{border-color:var(--hd)}
+.cdots{display:flex;gap:8px}
+.cdots button{width:10px;height:10px;padding:0;border:0;border-radius:5px;background:var(--line);cursor:pointer;transition:width .3s,background .3s}
+.cdots button[aria-current=true]{width:28px;background:var(--laser)}
+.cdots button::after{content:"";display:block;width:44px;height:44px;margin:-17px 0 0 -17px}
+.cc{justify-content:center;margin-top:24px}
+.ocs{margin:0;background:var(--nv);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(12,27,51,.55);height:100%;display:flex;flex-direction:column}
+.oimg{position:relative;display:block;width:100%;aspect-ratio:16/10.5;padding:0;border:0;background:#0C1B33;cursor:zoom-in;overflow:hidden}
+.cs:not(.on) .oimg{cursor:pointer}
+.oimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.ocs figcaption{padding:16px 20px 20px;color:#fff}
+.ocs b{display:block;font:600 19px/1.3 Montserrat,sans-serif}
+.ocs span{display:block;font-size:16px;color:#C9D4E4;margin-top:4px}
+.cardq .dq{height:100%;box-shadow:0 18px 40px -26px rgba(12,27,51,.45)}
+.cardq .cs.on .dq{background:var(--nv);border-color:var(--nv)}
+.cardq .cs.on .dq blockquote,.cardq .cs.on .dq b{color:#fff}
+.cardq .cs.on .dq small{color:#C3CEDF}
+.cardq .cs.on .av{box-shadow:0 0 0 2px #fff}
+.cardq .cs.on .dq mark{background:linear-gradient(transparent 58%,rgba(228,71,45,.6) 58%)}
+.cardq .dq blockquote{font-size:18px;transition:color .5s}
+@media (prefers-reduced-motion:reduce){.cs{transition:none}}
+/* depoimentos */
+.dpg{display:grid;gap:20px}
+.dpl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:20px}
+.dq{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.dq blockquote{margin:0;font-size:17px;line-height:1.55;color:var(--ink);flex:1}
+.dq mark{background:linear-gradient(transparent 58%,rgba(228,71,45,.28) 58%);color:inherit;padding:0 2px}
+.stars{display:flex;gap:3px;color:#F2B705}
+.stars svg{width:18px;height:18px;fill:currentColor}
+.dq figcaption{display:flex;align-items:center;gap:12px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:700 17px/1 Montserrat,sans-serif;flex:none}
+.dq b{display:block;font:600 16px/1.25 Montserrat,sans-serif;color:var(--hd)}
+.dq small{display:block;font-size:14px;color:var(--mut)}
+.dq.big{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px 48px;align-items:center;background:var(--nv);border-color:var(--nv);padding:clamp(28px,3.4vw,44px);position:relative;overflow:hidden}
+.dq.big::before{content:"\201C";position:absolute;right:20px;top:-26px;font:700 200px/1 Montserrat,sans-serif;color:rgba(255,255,255,.07)}
+.dq.big .stars{grid-column:1}.dq.big blockquote{grid-column:1;grid-row:2;font:600 clamp(22px,2.3vw,30px)/1.3 Montserrat,sans-serif;letter-spacing:-.01em;color:#fff;position:relative}
+.dq.big mark{background:linear-gradient(transparent 60%,rgba(228,71,45,.55) 60%)}
+.dq.big b{color:#fff}
+.dq.big figcaption{grid-column:2;grid-row:1/span 2;justify-self:start;padding-left:32px;border-left:1px solid rgba(255,255,255,.18)}
+.dq.big .av{width:52px;height:52px;font-size:22px}
+.dq.big small{color:#C3CEDF}
+.dq.big .stars svg{width:22px;height:22px}
+.dph{display:none;font-size:14px;color:var(--mut);margin:16px 0 10px}
+/* pisos */
+.nvb{background:var(--nv2);color:#fff}
+.nvb h2{color:#fff}
+.nvb .lead{color:#C3CEDF}
+.rooms{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:28px}
+.rooms .rl{font:600 17px/1.2 Montserrat,sans-serif;margin-right:8px}
+.rooms button{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid rgba(255,255,255,.28);background:none;color:#D5DEEB;font:500 16px/1 Barlow,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.rooms button:hover{border-color:#fff;color:#fff}
+.rooms button[aria-pressed=true]{background:#fff;color:#13294B;border-color:#fff}
+.pis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.amo{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;transition:opacity .35s,border-color .35s}
+.amo.no{opacity:.45}
+.amo.yes{border-color:#3FB27A}
+.amo .sx{display:block;width:100%;height:auto;aspect-ratio:2.6/1}
+.amo .bd{padding:22px 24px 26px;display:grid;gap:18px}
+.amo .hh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.amo h3{font-size:24px;color:#fff}
+.amo .sub{color:#C3CEDF;font-size:16px;margin-top:4px}
+.bdg{font:600 16px/1 "Barlow Condensed",sans-serif;padding:8px 11px;border-radius:4px;white-space:nowrap}
+.bdg.y{background:#0F7D43;color:#fff}
+.bdg.n{background:#5C2A24;color:#FFD9D2}
+.bdg.p{background:#6B5418;color:#FFE9B0}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 3.4em;gap:12px;align-items:center;font-size:16px;color:#D5DEEB}
+.trk{height:8px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden}
+.trk i{display:block;height:100%;width:0;background:#fff;border-radius:4px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+#pisos.in .trk i{width:var(--v)}
+.bar b{font:600 16px/1 "Barlow Condensed",sans-serif;color:#fff;text-align:right}
+.amo .ins{font-size:16px;color:#C3CEDF;border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
+.vd{margin-top:24px;font-size:19px;color:#fff;max-width:70ch;min-height:2.6em}
+.vd b{font-family:Montserrat,sans-serif}
+/* dúvidas */
+.fq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px 64px;align-items:start}
+.fq .lead{margin:16px 0 24px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:12px 0;font:600 17px/1.35 Montserrat,sans-serif;color:var(--hd)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .25s;flex:none;margin-right:6px}
+details[open] summary::after{transform:rotate(-135deg)}
+details p{padding:0 0 20px;color:var(--mut);font-size:17px;max-width:64ch}
+/* orçamento */
+.orc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+form{display:grid;gap:18px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+label,legend{font:600 15px/1.3 Montserrat,sans-serif;color:var(--hd);display:block;margin-bottom:8px}
+fieldset{border:0;margin:0;padding:0}
+input,select,textarea{width:100%;font:16px/1.4 Barlow,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:6px;padding:12px 14px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hd);box-shadow:0 0 0 3px color-mix(in srgb,var(--hd) 18%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font:500 16px/1 Barlow,sans-serif;color:var(--ink)}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chips input:checked+span{background:var(--nv);border-color:var(--nv);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--laser);outline-offset:2px}
+.prev{position:sticky;top:96px;background:var(--nv);color:#fff;border-radius:12px;padding:28px;display:grid;gap:16px}
+.prev h3{font-size:22px}
+.bubble{background:#fff;color:#0F1B2E;border-radius:12px 12px 12px 3px;padding:16px 18px;white-space:pre-wrap;font-size:16px;line-height:1.5;min-height:110px}
+.prev .row{display:flex;flex-wrap:wrap;gap:10px}
+.prev small{color:#C3CEDF;font-size:15px}
+.next{list-style:none;margin:8px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.15);display:grid;gap:8px;counter-reset:n;font-size:16px;color:#D5DEEB}
+.next li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr)}
+.next li::before{content:counter(n);font:600 16px/1.5 "Barlow Condensed",sans-serif;color:#fff}
+/* footer */
+.ft{background:var(--nv2);color:#C9D4E4;padding:56px max(5vw,16px) 32px}
+.ftg{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.ft h4{font:600 15px/1.3 Montserrat,sans-serif;color:#fff;margin:0 0 14px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:16px}
+.ft a{text-decoration:none;color:#C9D4E4}
+.ft a:hover{color:#fff}
+.ft .logo{color:#fff;margin-bottom:16px}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:20px;font-size:14px;color:#9FB0C8}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 10px 28px rgba(0,0,0,.3);border-radius:999px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hint svg{animation:none}#bd .L,#bd .st,#bd .pl,#bd .pk{transition:none}#bd .dw{animation:none;stroke-dashoffset:0}.panel,.mp{animation:none}.pc .w,.pc .r,.trk i,.sw::before{transition:none}}
+@media (max-width:1240px){.nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--nv);flex-direction:column;padding:8px max(5vw,16px) 20px;border-top:1px solid rgba(255,255,255,.12)}.nav.open{display:flex}.nav a{padding:14px 4px;font-size:17px}.mn{display:grid;place-items:center}}
+@media (max-width:980px){.nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--nv);flex-direction:column;padding:8px max(5vw,16px) 20px;border-top:1px solid rgba(255,255,255,.12)}.nav.open{display:flex}.nav a{padding:14px 4px;font-size:17px}.mn{display:grid;place-items:center}.hdin .btn.sm{display:none}.stick{grid-template-columns:minmax(0,1fr);align-content:start;gap:16px;padding-top:20px}.stage{max-width:max(260px,calc((100svh - 330px)*1.739))}.steps li{display:none;padding-block:4px}.steps li.on{display:block}.steps li::before,.steps li::after{top:7px}.obra.static .steps li{display:block}.sl{display:contents}.stage{grid-row:1}.hint{margin-top:0}.cat,.fq,.orc{grid-template-columns:minmax(0,1fr)}.svc .op{transform:rotate(90deg)}.svc[aria-selected=true] .op{transform:rotate(-90deg)}.vl .v2::after{content:" (toque para fechar)";color:var(--mut);font-weight:500}.mp{padding:4px 0 28px;border-bottom:1px solid var(--line);display:grid;gap:20px;animation:op .35s ease}.panel{position:static;padding:4px 0 28px;border-bottom:1px solid var(--line);animation:op .35s ease}.svc[aria-selected=true]{border-bottom-color:transparent}.prev{position:static}.ftg{grid-template-columns:repeat(2,minmax(0,1fr))}.pcs{grid-template-columns:repeat(2,minmax(0,1fr))}.dpl{grid-template-columns:repeat(2,minmax(0,1fr))}.dq.big{grid-template-columns:minmax(0,1fr)}.dq.big figcaption{grid-column:1;grid-row:auto;padding-left:0;border-left:0}.prg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.prg h2{grid-column:1/-1}.prl::after{display:none}.hcg,.whyg{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}.why li:nth-child(4){border-left:0}.sols{grid-template-columns:repeat(2,minmax(0,1fr))}.sol.big{grid-column:1/-1;grid-row:auto;min-height:340px}.gv{grid-template-columns:minmax(0,1fr)}.gth{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.hero .wrap,.head,.pis{grid-template-columns:minmax(0,1fr)}.pcs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.row2,.ftg,.inc ul{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1 1 100%}.fab span{display:none}.fab{padding:0;width:56px;min-height:56px}.bar{grid-template-columns:minmax(0,1fr) 3.2em;gap:6px 12px}.bar span{grid-column:1/-1}.pcs{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:0 max(5vw,16px) 10px;margin:0 calc(-1*max(5vw,16px))}.pc{flex:0 0 84%;scroll-snap-align:center}.dpl{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:0 max(5vw,16px) 10px;margin:0 calc(-1*max(5vw,16px))}.dpl .dq{flex:0 0 84%;scroll-snap-align:center}.dph{display:block}.gv{grid-template-columns:minmax(0,1fr)}.gth{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.gth button{flex:0 0 38%;scroll-snap-align:start}.ginfo .btn{align-self:stretch}.prg{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:repeat(2,minmax(0,1fr))}.why li{border-left:0!important}.why li:last-child{grid-column:1/-1}.sel li{font-size:15px;padding:16px}.sols{grid-template-columns:minmax(0,1fr)}.sol{min-height:220px}.sol.big{min-height:300px}.cr .btn{flex:1 1 100%}.lb figure{padding:60px 12px 84px}.lbn{top:auto;bottom:14px;margin:0}.swh{display:block}.amo .bd{padding:18px 18px 22px}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="wrap hdin">
+    <a href="#inicio" class="logo" aria-label="Mafra Acabamentos, início">
+      <svg viewBox="-1.5 -1.5 63 33" aria-hidden="true"><path d="M10 10L20 20 10 30 0 20Z M30 10L40 20 30 30 20 20Z M50 10L60 20 50 30 40 20Z M20 0L30 10 20 20 10 10Z M40 0L50 10 40 20 30 10Z" fill="none" stroke="#fff" stroke-width="2.2"/></svg>
+      <div><b>MAFRA</b><span>ACABAMENTOS</span></div>
+    </a>
+    <nav class="nav" id="nav" aria-label="Seções">
+      <a href="#inicio">Início</a>
+      <a href="#obra">Como fazemos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#obras">Serviços realizados</a>
+      <a href="#clientes">Depoimentos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#orcamento">Orçamento</a>
+    </nav>
+    <a class="btn g sm wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento.">Pedir orçamento</a>
+    <button class="mn" id="mn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="loc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Gesso, drywall e pisos em Londrina e região</p>
+      <h1>Parede, teto, drywall e piso com acabamentos que dão orgulho de mostrar.</h1>
+    </div>
+    <p>Drywall, forros com sanca, fachadas em Glasroc X, pisos laminado e vinílico e reparos. Prazo por escrito e cada etapa feita do jeito certo.</p>
+  </div>
+</section>
+
+<section class="obra" id="obra" aria-label="Como fazemos: do projeto ao ambiente pronto">
+  <div class="stick">
+    <div class="sl">
+      <ol class="steps" id="steps">
+        <li class="on" data-n="1"><b>Projeto e medição</b><span>Medimos o ambiente e definimos com você parede, forro, piso e pontos de luz.</span></li>
+        <li data-n="2"><b>Marcação a laser</b><span>Nível e prumo marcados com laser. É o que garante parede reta e forro alinhado.</span></li>
+        <li data-n="3"><b>Estrutura</b><span>Guias e montantes de aço galvanizado, com reforço onde vão TV, armários e prateleiras.</span></li>
+        <li data-n="4"><b>Fechamento</b><span>Placas parafusadas e juntas tratadas com fita e massa. Parede lisa, pronta para pintura.</span></li>
+        <li data-n="5"><b>Forro e luz</b><span>O forro rebaixado esconde a fiação. A sanca leva a luz indireta e os spots ficam embutidos.</span></li>
+        <li data-n="6"><b>Piso</b><span>Base conferida, manta e réguas encaixadas. O rodapé fecha o acabamento. Ambiente pronto.</span></li>
+      </ol>
+      <p class="hint"><span id="hint">Role a página para ver a obra acontecer.</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></p>
+    </div>
+    <div class="stage"><svg id="bd" viewBox="0 0 800 460" role="img" aria-label="Desenho de um cômodo que passa do projeto ao ambiente pronto: marcação a laser, estrutura de aço, placas de drywall com nicho, forro com sanca e piso laminado."></svg></div>
+  </div>
+</section>
+
+<section class="hcta">
+  <div class="wrap hcg">
+    <div>
+      <h2>Gostou do que viu? A gente faz o seu.</h2>
+      <div class="cr"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Pedir orçamento pelo WhatsApp</a><span>Resposta rápida e atendimento personalizado.</span></div>
+    </div>
+    <ul class="sel">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v3M17 3v3M4 8h16M5 5h14v15H5z"/><path d="M9 13l2 2 4-4"/></svg>Orçamento rápido</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Execução segura</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 5-9 13L3 8z"/><path d="M3 8h18M12 21L8 8l4-5 4 5z"/></svg>Acabamento de alto padrão</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.7c2.4.2 4.3 2 4.8 5"/></svg>Equipe especializada</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band gs prb" id="problemas">
+  <div class="wrap prg">
+    <h2>Você enfrenta algum desses problemas?</h2>
+    <ul class="prl">
+      <li>Ambiente sem acabamento e sem personalidade</li>
+      <li>Precisa dividir espaços de forma rápida e limpa</li>
+      <li>Quer isolamento acústico e mais conforto</li>
+      <li>Está com gesso danificado e precisa de reparo</li>
+    </ul>
+    <div class="prs">
+      <h3><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0F7D43"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>A Mafra resolve para você</h3>
+      <p>Projetos sob medida, materiais de qualidade e uma equipe pronta para executar com segurança e dentro do prazo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band nvb" id="solucoes">
+  <div class="wrap">
+    <div class="head">
+      <h2>Nossas soluções</h2>
+      <p class="lead">Do projeto à execução, entregamos o que o seu ambiente precisa.</p>
+    </div>
+    <div class="sols">
+      <a class="sol big" href="#servicos" data-k="forro"><img src="obras/sol-forro.jpg" alt="" loading="lazy"><span class="sc"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M6 6v4h12V6"/><path d="M8 14l-1 3M16 14l1 3M12 14v4"/></svg></span><span><b>Forros de gesso e sancas</b><small>Teto liso, sanca com luz indireta e spots. Mais elegância e valorização do ambiente.</small></span></span></a>
+      <a class="sol" href="#servicos" data-k="drywall"><img src="obras/sol-drywall.jpg" alt="" loading="lazy"><span class="sc"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18M10 3v18M16 3v18M2 3h20M2 21h20"/></svg></span><span><b>Paredes de drywall</b><small>Divisórias, fechamentos e ambientes sob medida.</small></span></span></a>
+      <a class="sol" href="#servicos" data-k="forro"><img src="obras/sol-rebaixamento.jpg" alt="" loading="lazy"><span class="sc"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h20M5 5v5h14V5"/><circle cx="9" cy="15" r="1.5"/><circle cx="15" cy="15" r="1.5"/></svg></span><span><b>Rebaixamento de teto</b><small>Esconde fiação e tubulação e valoriza a iluminação.</small></span></span></a>
+      <a class="sol" href="#servicos" data-k="gesso"><img src="obras/sol-reparos.jpg" alt="" loading="lazy"><span class="sc"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5l4 4M4 20l7-7M12 4l8 8-3 3-8-8z"/></svg></span><span><b>Reparos e manutenção</b><small>Correções, ajustes e recuperação de gesso e drywall.</small></span></span></a>
+      <a class="sol" href="#servicos" data-k="vinilico"><img src="obras/sol-pisos.jpg" alt="" loading="lazy"><span class="sc"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20L7 4h10l5 16zM8.5 20L10 4M15.5 20L14 4"/></svg></span><span><b>Pisos laminado e vinílico</b><small>Instalação com base nivelada, manta e rodapé.</small></span></span></a>
+    </div>
+    <p class="note sn">Imagens ilustrativas dos tipos de serviço.</p>
+    <div class="cr"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Pedir orçamento pelo WhatsApp</a><span>Resposta rápida e sem compromisso.</span></div>
+  </div>
+</section>
+
+<section class="band" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Antes e depois de cada serviço</h2>
+      <p class="lead">Uma equipe só para parede, teto e piso. Escolha um serviço para comparar e ver o que está incluído.</p>
+    </div>
+    <div class="cat">
+      <div><p class="svh"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v6M13 10V8a2 2 0 0 1 4 0v4M9 11V9a2 2 0 0 0-4 0v5a7 7 0 0 0 7 7h1a6 6 0 0 0 6-6v-3a2 2 0 0 0-4 0"/></svg>Escolha um serviço para abrir o antes e depois.</p><div class="svl" role="tablist" aria-label="Serviços" id="svl"></div></div>
+      <div class="panel" id="panel" role="tabpanel">
+        <div class="cmp" id="baCmp">
+          <svg class="a" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+          <svg class="d" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+          <div class="laser"></div>
+          <div class="hdl" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+          <span class="tag ta">Antes</span><span class="tag td">Depois</span><span class="tag tn" id="baName"></span>
+          <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois">
+        </div>
+        <div class="inc"><h3 id="incT"></h3><ul id="incL"></ul></div>
+        <p class="note">Ilustrações dos serviços. Na versão final entram as fotos reais das obras da Mafra.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band gs" id="por-que">
+  <div class="wrap whyg">
+    <h2>Por que escolher a Mafra?</h2>
+    <ul class="why">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 5-9 13L3 8z"/><path d="M3 8h18M12 21L8 8l4-5 4 5z"/></svg><span>Qualidade no acabamento</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.7c2.4.2 4.3 2 4.8 5"/></svg><span>Equipe especializada</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span>Compromisso com o prazo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></svg><span>Materiais de confiança</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><span>Atendimento personalizado</span></li>
+    </ul>
+  </div>
+  <div class="wrap"><div class="cr"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Pedir orçamento pelo WhatsApp</a><span>Resposta rápida e sem compromisso.</span></div></div>
+</section>
+
+<section class="band" id="obras">
+  <div class="wrap">
+    <div class="head">
+      <h2>Serviços realizados</h2>
+      <p class="lead">Obras da Mafra, do início ao acabamento. Toque na foto do centro para ver em tela cheia.</p>
+    </div>
+    <div class="flt" role="group" aria-label="Filtrar obras" id="flt">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="drywall" aria-pressed="false">Drywall e forro</button>
+      <button type="button" data-f="pisos" aria-pressed="false">Pisos</button>
+    </div>
+    <div class="car" id="carO" aria-roledescription="carrossel" aria-label="Obras realizadas">
+      <div class="cv"></div>
+      <div class="cctl"><button type="button" class="cbt cp" aria-label="Obra anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="cdots"></div><button type="button" class="cbt cn" aria-label="Próximo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="cr cc"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vi as obras no site da Mafra e quero um orçamento."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Quero um resultado assim</a><span>Resposta rápida e sem compromisso.</span></div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Foto da obra">
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lbx" id="lbX" aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="lbn lbp" id="lbP" aria-label="Foto anterior"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button type="button" class="lbn lbr" id="lbN" aria-label="Próxima foto"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</dialog>
+
+<section class="band jc" id="do-jeito-certo">
+  <svg class="bgd" viewBox="0 0 600 420" aria-hidden="true"><g fill="none" stroke="#13294B" stroke-width="3"><path d="M40 400V170L300 30 560 170V400Z"/><path d="M40 170H560M300 30V400M170 100V400M430 100V400M105 135V400M235 65V400M365 65V400M495 135V400M40 285H560"/><path d="M40 170L170 400M560 170L430 400M170 100L300 285 430 100"/></g></svg>
+  <div class="wrap">
+    <div class="head">
+      <h2>Onde a obra costuma dar errado, e como a gente faz</h2>
+      <div>
+        <p class="lead">Quem já reformou conhece essas histórias. Compare.</p>
+        <div class="sw" role="group" aria-label="Comparar"><button type="button" id="swW" aria-pressed="true">Jeito comum</button><button type="button" id="swR" aria-pressed="false">Jeito Mafra</button></div>
+      </div>
+    </div>
+    <p class="swh">Arraste para o lado para ver todos.</p>
+    <div class="pcs" id="pcs">
+      <article class="pc" style="--i:0"><div class="art"><svg viewBox="0 0 200 110" aria-hidden="true" data-d="prazo"></svg></div><div class="tx"><div class="w"><h3>Obra que não termina</h3><p>Sem prazo combinado, a obra estica por semanas.</p></div><div class="r"><h3>Cronograma por escrito</h3><p>Cada etapa com data, combinada antes do primeiro dia.</p></div></div></article>
+      <article class="pc" style="--i:1"><div class="art"><svg viewBox="0 0 200 110" aria-hidden="true" data-d="vinil"></svg></div><div class="tx"><div class="w"><h3>Vinílico ondulando</h3><p>Colado direto na cerâmica, copia rejuntes e desníveis.</p></div><div class="r"><h3>Base regularizada antes</h3><p>Nivelamos o piso antigo. Só então o vinílico entra.</p></div></div></article>
+      <article class="pc" style="--i:2"><div class="art"><svg viewBox="0 0 200 110" aria-hidden="true" data-d="lam"></svg></div><div class="tx"><div class="w"><h3>Laminado barulhento</h3><p>Sem a manta certa, a pisada ecoa até no vizinho.</p></div><div class="r"><h3>Manta certa, sempre</h3><p>Usamos a manta indicada pelo fabricante do piso.</p></div></div></article>
+      <article class="pc" style="--i:3"><div class="art"><svg viewBox="0 0 200 110" aria-hidden="true" data-d="trinca"></svg></div><div class="tx"><div class="w"><h3>Trinca na emenda</h3><p>Junta sem fita aparece depois da pintura.</p></div><div class="r"><h3>Junta tratada</h3><p>Fita e massa em demãos, com lixamento entre elas.</p></div></div></article>
+      <article class="pc" style="--i:4"><div class="art"><svg viewBox="0 0 200 110" aria-hidden="true" data-d="tv"></svg></div><div class="tx"><div class="w"><h3>TV que não para na parede</h3><p>Faltou reforço dentro da estrutura.</p></div><div class="r"><h3>Reforço antes de fechar</h3><p>Colocamos reforço nos pontos que você indicar.</p></div></div></article>
+      <article class="pc cta"><h3>Quer sua obra feita assim?</h3><p>Conta o que você precisa e a gente monta o orçamento com prazo por escrito.</p><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento.">Pedir orçamento</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="clientes">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="star" viewBox="0 0 20 20"><path d="M10 1.4l2.6 5.5 6 .8-4.4 4.2 1.1 6L10 15l-5.3 2.9 1.1-6L1.4 7.7l6-.8z"/></symbol></svg>
+  <div class="wrap">
+    <div class="head">
+      <h2>O que nossos clientes dizem</h2>
+      <p class="lead">Quem contratou fala de prazo e capricho. Avaliações reais de clientes da Mafra no Google.</p>
+    </div>
+    
+    <div class="car cardq" id="carD" aria-roledescription="carrossel" aria-label="Depoimentos">
+      <div class="cv">
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Excelente atendimento, qualidade e muita seriedade e profissionalismo. <mark>Trabalho entregue antes do combinado.</mark> Parabéns pelo trabalho.</blockquote><figcaption><span class="av" style="--c:#E4472D">P</span><span><b>Pablo Rafael Candido</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Empresa muito profissional, desde o primeiro atendimento até a finalização do serviço. Tudo feito com capricho e responsabilidade. Super recomendo.</blockquote><figcaption><span class="av" style="--c:#13294B">F</span><span><b>Fernando Assis</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Equipe Mafra extremamente atenciosa e comprometida com um trabalho caprichoso e de qualidade. Atendimento ágil, eficiente e sempre prestativo. Recomendo!</blockquote><figcaption><span class="av" style="--c:#5B7393">M</span><span><b>Mariana</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Empresa muito competente e preço justo. <mark>Serviço entregue antes do prazo esperado.</mark> Recomendo.</blockquote><figcaption><span class="av" style="--c:#6A4C93">O</span><span><b>Open Stock</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Atendimento excelente, tudo em um só lugar, não deixa a desejar em nada! Ótima qualidade nos serviços, super indico.</blockquote><figcaption><span class="av" style="--c:#8E5E3B">F</span><span><b>Fernanda Yngrid</b><small>Local Guide no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Excelente atendimento, serviço, e o material de ótima qualidade. Muito bonito ficou a minha janela.</blockquote><figcaption><span class="av" style="--c:#3F6E5A">M</span><span><b>Micro Verdes</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+        <div class="cs"><figure class="dq"><span class="stars" role="img" aria-label="5 de 5 estrelas"></span><blockquote>Atendeu minhas necessidades e expectativas, ótimo atendimento, <mark>dentro do prazo!</mark></blockquote><figcaption><span class="av" style="--c:#1F6FA8">I</span><span><b>Cliente Mafra</b><small>Avaliação no Google</small></span></figcaption></figure></div>
+      </div>
+      <div class="cctl"><button type="button" class="cbt cp" aria-label="Depoimento anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="cdots"></div><button type="button" class="cbt cn" aria-label="Próximo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band nvb" id="pisos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Laminado ou vinílico?</h2>
+      <p class="lead">Os dois deixam o ambiente lindo, mas não servem para os mesmos lugares. Escolha o cômodo e veja qual indicamos.</p>
+    </div>
+    <div class="rooms" role="group" aria-label="Onde vai o piso?"><span class="rl">Onde vai o piso?</span>
+      <button type="button" data-r="quarto">Quarto</button><button type="button" data-r="sala" aria-pressed="true">Sala</button><button type="button" data-r="escritorio">Escritório</button><button type="button" data-r="cozinha">Cozinha</button><button type="button" data-r="lavanderia">Lavanderia</button><button type="button" data-r="banheiro">Banheiro</button>
+    </div>
+    <div class="pis">
+      <article class="amo" id="amoL">
+        <svg class="sx" viewBox="0 0 260 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-sw="lam"></svg>
+        <div class="bd">
+          <div class="hh"><div><h3>Piso laminado</h3><p class="sub">HDF (madeira prensada) com camada decorativa</p></div><span class="bdg" id="bdgL"></span></div>
+          <div class="bars">
+            <div class="bar"><span>Resiste à umidade</span><div class="trk"><i style="--v:25%"></i></div><b>Baixa</b></div>
+            <div class="bar"><span>Silêncio e conforto</span><div class="trk"><i style="--v:55%"></i></div><b>Média</b></div>
+            <div class="bar"><span>Economia</span><div class="trk"><i style="--v:85%"></i></div><b>Alta</b></div>
+          </div>
+          <p class="ins">Flutuante, com encaixe click sobre manta. Só para áreas secas.</p>
+        </div>
+      </article>
+      <article class="amo" id="amoV">
+        <svg class="sx" viewBox="0 0 260 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-sw="vin"></svg>
+        <div class="bd">
+          <div class="hh"><div><h3>Piso vinílico</h3><p class="sub">PVC com camada de uso protetora</p></div><span class="bdg" id="bdgV"></span></div>
+          <div class="bars">
+            <div class="bar"><span>Resiste à umidade</span><div class="trk"><i style="--v:80%"></i></div><b>Alta</b></div>
+            <div class="bar"><span>Silêncio e conforto</span><div class="trk"><i style="--v:85%"></i></div><b>Alta</b></div>
+            <div class="bar"><span>Economia</span><div class="trk"><i style="--v:58%"></i></div><b>Média</b></div>
+          </div>
+          <p class="ins">Colado ou click. Pode ir sobre cerâmica firme, depois de regularizada.</p>
+        </div>
+      </article>
+    </div>
+    <p class="vd" id="vd" aria-live="polite"></p>
+    <div class="cr"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento de piso."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Pedir orçamento pelo WhatsApp</a><span>A gente mede e indica o piso certo para cada cômodo.</span></div>
+  </div>
+</section>
+
+<section class="band" id="duvidas">
+  <div class="wrap fq">
+    <div>
+      <h2>Dúvidas frequentes</h2>
+      <p class="lead">Não achou sua pergunta? Manda no WhatsApp que a gente responde.</p>
+      <a class="btn n wa" href="https://wa.me/554333395705" data-msg="Olá! Tenho uma dúvida sobre um serviço da Mafra.">Tirar dúvida no WhatsApp</a>
+    </div>
+    <div>
+      <details><summary>Parede de drywall aguenta TV e armário?</summary><p>Aguenta. Na montagem, colocamos reforço dentro da parede nos pontos onde vão TV, prateleiras ou armários e usamos buchas próprias para drywall. Por isso é importante avisar o que vai ser pendurado antes de fecharmos a parede.</p></details>
+      <details><summary>Em quanto tempo o serviço é realizado?</summary><p>Depende da metragem e do serviço, mas drywall, forro e piso são sistemas rápidos: na maioria dos casos o trabalho leva dias, não semanas. O prazo exato vem escrito no orçamento.</p></details>
+      <details><summary>Faz muita sujeira?</summary><p>Bem menos que obra de alvenaria. Drywall e forro são construção a seco e os pisos são instalados por encaixe ou colagem. Protegemos piso e móveis e deixamos o local limpo na entrega.</p></details>
+      <details><summary>Drywall isola barulho?</summary><p>Sim, quando a parede leva lã mineral no miolo e as placas certas. Para quarto, home office ou estúdio, indicamos a composição na visita técnica.</p></details>
+      <details><summary>Dá para colocar piso vinílico em cima da cerâmica?</summary><p>Dá, desde que a cerâmica esteja firme. Antes, regularizamos a base para os rejuntes e desníveis não aparecerem no vinílico.</p></details>
+      <details><summary>O que é a fachada em Glasroc X?</summary><p>É uma placa de gesso com manta de fibra de vidro, feita para área externa e resistente à umidade. Instalada sobre estrutura metálica, permite fachadas, platibandas e beirais lisos ou com frisos, sem o peso e o tempo da alvenaria.</p></details>
+      <details><summary>Como funciona o orçamento?</summary><p>Você manda fotos e medidas aproximadas pelo WhatsApp, a gente faz a visita técnica e envia o orçamento por escrito, com prazo. Tudo sem compromisso.</p></details>
+      <details><summary>Vocês fornecem os materiais?</summary><p>Sim. Fazemos a instalação com material e mão de obra especializada.</p></details>
+      <details><summary>Atendem apenas em Londrina?</summary><p>Atendemos Londrina e região. Se a sua obra é em outra cidade, chame no WhatsApp que a gente avalia.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band gs" id="orcamento">
+  <div class="wrap">
+    <div class="head">
+      <h2>Pronto para transformar seu ambiente?</h2>
+      <p class="lead">Fale com a nossa equipe e peça um orçamento sem compromisso. Preencha o que souber: a mensagem é montada ao lado e vai direto para o nosso WhatsApp.</p>
+    </div>
+    <div class="orc">
+      <form id="orc" novalidate>
+        <div class="row2">
+          <div><label for="nome">Seu nome</label><input id="nome" autocomplete="name" placeholder="Como podemos te chamar"></div>
+          <div><label for="local">Bairro e cidade</label><input id="local" autocomplete="address-level2" placeholder="Ex.: Gleba Palhano, Londrina"></div>
+        </div>
+        <fieldset>
+          <legend>Serviços</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="sv" value="drywall"><span>Drywall</span></label>
+            <label><input type="checkbox" name="sv" value="forro e sanca"><span>Forro e sanca</span></label>
+            <label><input type="checkbox" name="sv" value="reparos"><span>Reparos</span></label>
+            <label><input type="checkbox" name="sv" value="fachada em Glasroc X"><span>Fachada Glasroc X</span></label>
+            <label><input type="checkbox" name="sv" value="piso laminado"><span>Piso laminado</span></label>
+            <label><input type="checkbox" name="sv" value="piso vinílico"><span>Piso vinílico</span></label>
+          </div>
+        </fieldset>
+        <div class="row2">
+          <div><label for="m2">Metragem aproximada (m²)</label><input id="m2" type="number" inputmode="decimal" min="1" placeholder="Ex.: 25"></div>
+          <div><label for="prazo">Quando quer começar?</label><select id="prazo"><option value="">Escolha</option><option>O quanto antes</option><option>Nos próximos 30 dias</option><option>Em 2 a 3 meses</option><option>Ainda estou pesquisando</option></select></div>
+        </div>
+        <div><label for="det">Conte um pouco da obra</label><textarea id="det" placeholder="Ex.: quero dividir a sala para fazer um home office e trocar o piso do quarto"></textarea></div>
+      </form>
+      <aside class="prev" aria-label="Prévia da mensagem">
+        <h3>Sua mensagem</h3>
+        <div class="bubble" id="msg"></div>
+        <div class="row">
+          <a class="btn g" id="send" href="https://wa.me/554333395705"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Enviar pelo WhatsApp</a>
+          <button class="btn o" type="button" id="copy">Copiar texto</button>
+        </div>
+        <small>Ou chame direto no (43) 3339-5705.</small>
+        <ol class="next" aria-label="O que acontece depois">
+          <li>Respondemos no WhatsApp e tiramos as primeiras dúvidas.</li>
+          <li>Agendamos a visita técnica para medir o local.</li>
+          <li>Você recebe o orçamento por escrito, com prazo.</li>
+          <li>Combinamos a data de início.</li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ftg">
+      <div>
+        <a href="#inicio" class="logo" aria-label="Mafra Acabamentos, início">
+          <svg viewBox="-1.5 -1.5 63 33" aria-hidden="true"><path d="M10 10L20 20 10 30 0 20Z M30 10L40 20 30 30 20 20Z M50 10L60 20 50 30 40 20Z M20 0L30 10 20 20 10 10Z M40 0L50 10 40 20 30 10Z" fill="none" stroke="#fff" stroke-width="2.2"/></svg>
+          <div><b>MAFRA</b><span>ACABAMENTOS</span></div>
+        </a>
+        <p style="font-size:16px;max-width:34ch">Drywall, forros, gesso, fachadas e pisos, com prazo por escrito e cada etapa feita do jeito certo.</p>
+      </div>
+      <div><h4>Serviços</h4><ul><li><a href="#servicos">Paredes de drywall</a></li><li><a href="#servicos">Forros e sancas</a></li><li><a href="#servicos">Reparos e manutenção</a></li><li><a href="#servicos">Fachadas Glasroc X</a></li><li><a href="#pisos">Laminado e vinílico</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="#obra">Como fazemos</a></li><li><a href="#obras">Serviços realizados</a></li><li><a href="#clientes">Depoimentos</a></li><li><a href="#do-jeito-certo">Do jeito certo</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a class="wa" href="https://wa.me/554333395705">WhatsApp (43) 3339-5705</a></li><li><a href="https://www.instagram.com/mafraacabamentos/">Instagram @mafraacabamentos</a></li><li>contato@mafraacabamentos.com.br</li><li>Atendemos Londrina e região</li></ul></div>
+    </div>
+    <div class="fb"><span>© 2026 Mafra Acabamentos</span><span>Transformamos ambientes. Valorizamos sonhos.</span></div>
+  </div>
+</footer>
+
+<a class="btn g fab wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento." aria-label="Orçamento pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span>Orçamento</span></a>
+
+<script>
+{
+const WA='554333395705';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+$$('a.wa').forEach(a=>{a.href=wa(a.dataset.msg||'Olá! Vim pelo site da Mafra e quero um orçamento.')});
+
+/* ---------- geometria do cômodo ---------- */
+const L=(a,b,t)=>a+(b-a)*t;
+const C=(u,v)=>[L(L(-6,806,u),L(160,640,u),v),L(0,90,v)];
+const F=(u,v)=>[L(L(-43,843,u),L(160,640,u),v),L(460,350,v)];
+const P=a=>a.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+const pg=(a,f,x='')=>`<polygon points="${P(a)}" fill="${f}" ${x}/>`;
+const ln=(a,b,s,w=1,x='')=>`<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${s}" stroke-width="${w}" ${x}/>`;
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const R={back:[[160,90],[640,90],[640,350],[160,350]],left:[[-6,0],[160,90],[160,350],[-43,460]],right:[[806,0],[640,90],[640,350],[843,460]],ceil:[[-6,0],[806,0],[640,90],[160,90]],floor:[[160,350],[640,350],[843,460],[-43,460]]};
+const SANCA=[C(.14,.22),C(.86,.22),C(.86,.84),C(.14,.84)];
+const LAM=['#C79D6E','#B98E60','#D0A87A','#BF9466'],VIN=['#ACA295','#A0968A','#B6AC9F','#9A9084'];
+
+function ceil(k){
+  seed=11;
+  if(k==='raw'){
+    let s=pg(R.ceil,'#A8A49D');
+    for(let v=.15;v<1;v+=.17)s+=ln(C(0,v),C(1,v),'#97938C',1.2);
+    s+='<path d="M60 22C260 40 420 30 560 70" stroke="#6E7683" stroke-width="4" fill="none"/><path d="M120 10C300 30 520 18 700 40" stroke="#5E6672" stroke-width="3" fill="none"/>';
+    const h=C(.5,.6);
+    return s+ln(h,[h[0],h[1]+46],'#2B2B2B',1.5)+`<circle cx="${h[0].toFixed(1)}" cy="${(h[1]+52).toFixed(1)}" r="7" fill="#FFE3A3"/>`;
+  }
+  let s=pg(R.ceil,'#F6F5F2');
+  if(k==='forro'){
+    s+=pg(SANCA,'#ECEAE5')+`<polygon points="${P(SANCA)}" fill="none" stroke="#FFC46B" stroke-width="10" opacity=".3"/><polygon points="${P(SANCA)}" fill="none" stroke="#FFD58F" stroke-width="2.5"/>`;
+    [[.06,.35],[.06,.75],[.94,.35],[.94,.75]].forEach(([u,v])=>{const p=C(u,v);s+=`<ellipse cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" rx="7" ry="3" fill="#FFF1CF" stroke="#C9C3B8"/>`});
+  }
+  return s;
+}
+const NICHO='<rect x="320" y="160" width="160" height="88" fill="#D9D4CC"/><rect x="320" y="160" width="160" height="12" fill="#C4BEB4"/><rect x="326" y="163" width="148" height="3" fill="#FFD58F"/><rect x="340" y="214" width="40" height="34" fill="#13294B"/><rect x="434" y="232" width="16" height="16" fill="#B9875E"/><circle cx="442" cy="220" r="13" fill="#6E8F5E"/><rect x="230" y="270" width="340" height="66" fill="#FFFFFF" opacity=".55"/><rect x="230" y="268" width="340" height="4" fill="#CFC9BF"/>';
+const RODAPE='<rect x="160" y="336" width="480" height="14" fill="#FFFFFF"/><line x1="160" y1="336" x2="640" y2="336" stroke="#D8D3CB"/>';
+const WALLG=id=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7EA"/><stop offset=".45" stop-color="#EFEDE8"/><stop offset="1" stop-color="#E6E3DD"/></linearGradient>`;
+function back(k,id){
+  seed=11;
+  if(k==='studs'){
+    let s=pg(R.back,'#2D394B')+'<rect x="160" y="90" width="480" height="9" fill="#AEB6BF"/><rect x="160" y="341" width="480" height="9" fill="#AEB6BF"/>';
+    for(let x=168;x<=600;x+=38)s+=`<rect x="${x}" y="99" width="9" height="242" fill="#BCC3CB"/><rect x="${x+6}" y="99" width="3" height="242" fill="#8B95A1"/>`;
+    return s+'<rect x="566" y="99" width="74" height="242" fill="#E9E6E0"/><rect x="566" y="99" width="3" height="242" fill="#CFCAC2"/>';
+  }
+  if(k==='reboco'){
+    let s=pg(R.back,'#C7C1B6');
+    for(let i=0;i<60;i++)s+=`<ellipse cx="${(170+rnd()*460).toFixed(0)}" cy="${(100+rnd()*240).toFixed(0)}" rx="${(6+rnd()*26).toFixed(0)}" ry="${(4+rnd()*14).toFixed(0)}" fill="${rnd()>.5?'#B3AC9F':'#D5CFC5'}" opacity=".7"/>`;
+    return s+'<path d="M300 110l14 30-8 22 18 34-6 28" stroke="#857E72" stroke-width="2" fill="none"/><path d="M520 240l-20 24 6 20-16 30" stroke="#857E72" stroke-width="2" fill="none"/>';
+  }
+  return pg(R.back,`url(#${id}w)`)+RODAPE+(k==='nicho'?NICHO:'');
+}
+function plank(i,n,tn,ed){
+  const a=i/n,b=(i+1)/n;
+  let s=pg([F(a,1),F(b,1),F(b,0),F(a,0)],tn[Math.floor(rnd()*4)]);
+  let v=rnd()*.5;while(v<1){s+=ln(F(a,v),F(b,v),ed,1.2);v+=.35+rnd()*.4}
+  return s+ln(F(a,0),F(a,1),ed,.9);
+}
+function floor(k){
+  seed=11;
+  if(k==='contra'){
+    let s=pg(R.floor,'#9D9992');
+    for(let i=0;i<80;i++){const p=F(rnd(),rnd());s+=`<circle cx="${p[0].toFixed(0)}" cy="${p[1].toFixed(0)}" r="${(1+rnd()*2).toFixed(1)}" fill="#8A867F"/>`}
+    return s;
+  }
+  if(k==='ceram'){
+    let s=pg(R.floor,'#D8C9B0');const n=10,vs=[0,.2,.38,.54,.68,.8,.91,1];
+    for(let i=0;i<n;i++)for(let j=0;j<vs.length-1;j++)if(rnd()<.14)s+=pg([F(i/n,vs[j]),F((i+1)/n,vs[j]),F((i+1)/n,vs[j+1]),F(i/n,vs[j+1])],'#C4B497');
+    for(let i=0;i<=n;i++)s+=ln(F(i/n,0),F(i/n,1),'#A3957E',2);
+    vs.forEach(v=>{s+=ln(F(0,v),F(1,v),'#A3957E',2)});
+    return s;
+  }
+  const lam=k==='lam',n=lam?16:22;let s='';
+  for(let i=0;i<n;i++)s+=plank(i,n,lam?LAM:VIN,lam?'#93704C':'#857C70');
+  return s;
+}
+const EDGES=ln([160,90],[160,350],'#C9C4BB',1.5)+ln([640,90],[640,350],'#C9C4BB',1.5)+ln([160,350],[-43,460],'#BDB8AF',1)+ln([640,350],[843,460],'#BDB8AF',1);
+function room(id,c){
+  return `<defs>${WALLG(id+'w')}</defs>`+pg(R.left,'#DAD6CF')+pg(R.right,'#E3E0DA')+ceil(c.c)+back(c.b,id)+floor(c.f)+EDGES;
+}
+function fac(id,d){
+  let s=`<defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9DAEA"/><stop offset="1" stop-color="#F1F4F7"/></linearGradient><linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F93B5"/><stop offset="1" stop-color="#CFE0EE"/></linearGradient></defs><rect width="800" height="460" fill="url(#${id}s)"/><rect y="400" width="800" height="60" fill="#B7B2AA"/><rect y="400" width="800" height="6" fill="#9E9991"/>`;
+  if(!d){
+    s+='<rect x="170" y="100" width="460" height="300" fill="#B9A897"/>';
+    for(let y=100,r=0;y<400;y+=20,r++)for(let x=170-(r%2)*22;x<630;x+=44){const x0=Math.max(x,170),x1=Math.min(x+44,630);s+=`<rect x="${x0+1.5}" y="${y+1.5}" width="${x1-x0-3}" height="17" fill="${(x*7+y*3)%5?'#C98560':'#BD7754'}"/>`}
+    s+='<rect x="240" y="262" width="74" height="138" fill="#343A44"/><rect x="384" y="190" width="176" height="104" fill="#343A44"/>';
+    for(let x=190;x<630;x+=60)s+=`<line x1="${x}" y1="100" x2="${x+3}" y2="78" stroke="#6B4A3A" stroke-width="2.5"/>`;
+    return s;
+  }
+  s+='<rect x="170" y="118" width="460" height="282" fill="#EBE9E5"/>';
+  for(let y=146;y<400;y+=28)s+=`<line x1="170" y1="${y}" x2="630" y2="${y}" stroke="#D2CEC7" stroke-width="1.5"/>`;
+  s+='<rect x="160" y="88" width="480" height="34" fill="#13294B"/><rect x="170" y="122" width="460" height="8" fill="#000" opacity=".1"/>';
+  s+='<rect x="240" y="262" width="74" height="138" fill="#8E5E3B"/>'+[0,1,2,3,4].map(i=>`<line x1="${250+i*13}" y1="270" x2="${250+i*13}" y2="392" stroke="#7A4F31" stroke-width="2"/>`).join('')+'<rect x="300" y="322" width="4" height="22" fill="#D9C9A8"/>';
+  s+=`<rect x="380" y="186" width="184" height="112" fill="#2B2F35"/><rect x="386" y="192" width="172" height="100" fill="url(#${id}g)"/><line x1="472" y1="192" x2="472" y2="292" stroke="#2B2F35" stroke-width="4"/><polygon points="392,288 420,196 446,196 418,288" fill="#fff" opacity=".18"/>`;
+  s+='<rect x="221" y="236" width="10" height="6" fill="#2B2F35"/><path d="M226 242l-16 34h32z" fill="#FFE3A8" opacity=".4"/>';
+  return s+'<rect x="582" y="366" width="34" height="34" fill="#6B6E73"/><circle cx="599" cy="352" r="22" fill="#6E8F5E"/><circle cx="588" cy="342" r="12" fill="#7FA06C"/>';
+}
+
+/* ---------- a obra se montando ---------- */
+function callout(p,x,y,t){
+  const w=Math.round(t.length*7.4+22);
+  const ex=Math.min(Math.max(p[0],x+10),x+w-10),ey=p[1]<y?y-15:y+15;
+  return `${ln(p,[ex,ey],'#fff',1.5)}<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#E4472D" stroke="#fff" stroke-width="2"/><rect x="${x}" y="${y-15}" width="${w}" height="30" rx="4" fill="#0C1B33" stroke="#9DB4D8"/><text x="${x+11}" y="${y+5}">${t}</text>`;
+}
+function build(){
+  const b='#9DB4D8';
+  let s=`<defs>${WALLG('bdw')}</defs>`;
+  let bp='';
+  [R.back,R.ceil,R.floor,R.left,R.right].forEach(a=>{bp+=`<polygon class="dw" pathLength="1" points="${P(a)}" fill="none" stroke="${b}" stroke-width="1.3" opacity=".7"/>`});
+  bp+=`<polygon points="${P(SANCA)}" fill="none" stroke="${b}" stroke-width="1" stroke-dasharray="6 5" opacity=".6"/>`;
+  bp+=`<rect x="320" y="160" width="160" height="88" fill="none" stroke="${b}" stroke-dasharray="6 5" opacity=".6"/>`;
+  for(let i=2;i<16;i+=2)bp+=ln(F(i/16,0),F(i/16,1),b,.8,'opacity=".3"');
+  bp+=ln([160,336],[640,336],b,.8,'opacity=".5"');
+  s+=`<g class="L on" data-a="0">${bp}</g>`;
+  s+=`<g class="L" data-a="2">${pg(R.left,'#DAD6CF')+pg(R.right,'#E3E0DA')+ceil('raw')+floor('contra')+pg(R.back,'#22304A')}</g>`;
+  let st='<rect x="160" y="90" width="480" height="9" fill="#AEB6BF"/><rect x="160" y="341" width="480" height="9" fill="#AEB6BF"/>';
+  for(let x=168,i=0;x<=626;x+=38,i++)st+=`<g class="st" style="--i:${i}"><rect x="${x}" y="99" width="9" height="242" fill="#BCC3CB"/><rect x="${x+6}" y="99" width="3" height="242" fill="#8B95A1"/></g>`;
+  s+=`<g class="L" data-a="2">${st}</g>`;
+  let pl='';
+  for(let j=0;j<6;j++)pl+=`<rect class="pl" style="--i:${j}" x="${160+j*80}" y="90" width="80" height="260" fill="url(#bdw)"/>`;
+  pl+=`<g class="pl" style="--i:7">${RODAPE+NICHO}</g>`;
+  s+=`<g class="L" data-a="3">${pl}</g>`;
+  s+=`<g class="L" data-a="4">${ceil('forro')}</g>`;
+  seed=11;let pk='';
+  for(let i=0;i<16;i++)pk+=`<g class="pk" style="--i:${i}">${plank(i,16,LAM,'#93704C')}</g>`;
+  s+=`<g class="L" data-a="5">${pk}</g>`;
+  s+=`<g class="L" data-a="2">${EDGES}</g>`;
+  const las=(a,c)=>ln(a,c,'#E4472D',8,'opacity=".22"')+ln(a,c,'#FF6A4D',1.8);
+  s+=`<g class="L" data-a="1" data-z="3">${las([-6,186],[160,200])+las([160,200],[640,200])+las([640,200],[806,186])+las([400,0],[400,90])+las([400,90],[400,350])+las([400,350],[400,428])}<rect x="386" y="428" width="28" height="24" rx="3" fill="#F2B705"/><rect x="392" y="434" width="16" height="8" rx="2" fill="#2B2F35"/></g>`;
+  const co=[[1,[400,200],470,130,'Nível e prumo marcados a laser'],[2,[244,250],26,300,'Montantes de aço galvanizado'],[3,[520,210],452,300,'Placas e juntas tratadas'],[4,C(.5,.22),470,40,'Sanca com luz indireta'],[5,F(.62,.55),470,425,'Réguas encaixadas sobre manta']];
+  co.forEach(([k,p,x,y,t])=>{s+=`<g class="L" data-a="${k}" data-z="${k}">${callout(p.map(n=>+n.toFixed(1)),x,y,t)}</g>`});
+  return s;
+}
+const bd=$('#bd');bd.innerHTML=build();
+const fit=()=>$$('text',bd).forEach(t=>{try{const w=t.getBBox().width;if(w)t.previousElementSibling.setAttribute('width',Math.ceil(w+22))}catch(e){}});
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+const layers=$$('.L',bd),steps=$$('#steps li'),obra=$('#obra'),hint=$('#hint');
+let cur=-1;
+const setStep=i=>{
+  if(i===cur)return;cur=i;
+  layers.forEach(g=>{const a=+g.dataset.a,z=g.dataset.z?+g.dataset.z:99;g.classList.toggle('on',i>=a&&i<=z)});
+  steps.forEach((li,k)=>li.classList.toggle('on',k===i));
+  hint.textContent=i<5?'Role a página para ver a obra acontecer.':'Continue rolando.';
+};
+if(reduce){obra.classList.add('static');setStep(5);steps.forEach(li=>li.classList.add('on'))}else setStep(0);
+
+/* ---------- catálogo de serviços ---------- */
+const K={
+  drywall:[{c:'plain',b:'studs',f:'lam'},{c:'plain',b:'nicho',f:'lam'}],
+  forro:[{c:'raw',b:'liso',f:'lam'},{c:'forro',b:'liso',f:'lam'}],
+  gesso:[{c:'plain',b:'reboco',f:'vin'},{c:'plain',b:'liso',f:'vin'}],
+  laminado:[{c:'plain',b:'liso',f:'contra'},{c:'plain',b:'liso',f:'lam'}],
+  vinilico:[{c:'plain',b:'liso',f:'ceram'},{c:'plain',b:'liso',f:'vin'}]
+};
+const scene=(k,i,id)=>k==='fachada'?fac(id,i):room(id,K[k][i]);
+const S=[
+  {k:'drywall',n:'Paredes de drywall',d:'Divisórias, nichos, painéis de TV e home office. Rápido, limpo e com espaço para isolamento acústico.',inc:['Estrutura em aço galvanizado','Placa comum, verde (área úmida) ou rosa (resistente ao fogo)','Reforço para TV, armários e prateleiras','Juntas tratadas com fita e massa','Lã mineral para isolar barulho, se quiser','Nicho com LED sob medida']},
+  {k:'forro',n:'Forros e sancas',d:'Teto liso ou rebaixado, com sanca, cortineiro e spots. Esconde fiação e muda a luz do ambiente.',inc:['Forro rebaixado em drywall ou gesso','Sanca aberta ou fechada','Cortineiro','Furação para spots e luminárias','Alçapão de inspeção quando precisa','Pronto para pintura']},
+  {k:'gesso',n:'Reparos e manutenção',d:'Correções, ajustes e recuperação de forros e paredes de gesso e drywall.',inc:['Correção de trincas em forros e paredes','Recuperação de placas danificadas','Ajustes em sancas e acabamentos','Fechamento de furos e aberturas','Acabamento pronto para pintura','Limpeza na entrega']},
+  {k:'fachada',n:'Fachadas em Glasroc X',d:'Placa feita para área externa, que resiste à chuva e à umidade. Fachada moderna com obra leve e rápida.',inc:['Estrutura metálica','Placas Glasroc X para área externa','Juntas tratadas para uso externo','Platibandas, beirais e frisos','Base pronta para pintura ou textura','Sem o peso e o tempo da alvenaria']},
+  {k:'laminado',n:'Piso laminado',d:'Visual de madeira, instalação rápida e preço que cabe. Para quartos, salas e escritórios.',inc:['Conferência do nível do contrapiso','Manta indicada pelo fabricante','Réguas com encaixe click','Rodapé','Arremates nas portas','Limpeza na entrega']},
+  {k:'vinilico',n:'Piso vinílico',d:'Confortável, silencioso e resistente à umidade do dia a dia. Pode ir sobre o piso antigo, sem quebrar.',inc:['Regularização da base, inclusive sobre cerâmica','Réguas coladas ou click','Rodapé','Perfis de transição entre ambientes','Pode ir em cozinha e lavanderia','Sem quebra e sem entulho']}
+];
+const svl=$('#svl'),ba=$('#baCmp'),rg=$('#baRange'),incT=$('#incT'),incL=$('#incL');
+svl.innerHTML=S.map((s,i)=>`<button class="svc" role="tab" id="tab-${s.k}" aria-selected="${i===0}" aria-controls="panel" data-k="${s.k}"><span class="t">${s.n}</span><span class="d">${s.d}</span><span class="vl"><span class="v1">Ver antes e depois</span><span class="v2">Aberto</span></span><span class="op" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></button>`).join('');
+const show=k=>{
+  const s=S.find(x=>x.k===k)||S[0];
+  $('svg.a',ba).innerHTML=scene(s.k,0,'ca');$('svg.d',ba).innerHTML=scene(s.k,1,'cd');
+  incT.textContent='O que está incluído';$('#baName').textContent=s.n;
+  incL.innerHTML=s.inc.map(t=>`<li>${t}</li>`).join('');
+  $$('.svc',svl).forEach(b=>b.setAttribute('aria-selected',b.dataset.k===s.k));
+  $('#panel').setAttribute('aria-labelledby','tab-'+s.k);
+  rg.value=50;ba.style.setProperty('--x','50%');
+};
+const mq=matchMedia('(max-width:980px)'),panel=$('#panel'),cat=$('.cat');
+let curK='drywall';
+/* celular: cada serviço abre o próprio painel logo abaixo dele; nada acima muda de tamanho, então a tela não pula */
+const mPanel=k=>{
+  const s=S.find(x=>x.k===k),d=document.createElement('div');d.className='mp';
+  d.innerHTML=`<div class="cmp"><svg class="a" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${scene(k,0,'ma'+k)}</svg><svg class="d" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${scene(k,1,'md'+k)}</svg><div class="laser"></div><div class="hdl" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div><span class="tag ta">Antes</span><span class="tag td">Depois</span><span class="tag tn">${s.n}</span><input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois"></div><div class="inc"><h3>O que está incluído</h3><ul>${s.inc.map(t=>`<li>${t}</li>`).join('')}</ul></div>`;
+  const c=$('.cmp',d),r=$('input',d);r.addEventListener('input',()=>c.style.setProperty('--x',r.value+'%'));
+  return d;
+};
+const setOpen=(b,open)=>{b.setAttribute('aria-selected',open);b.setAttribute('aria-expanded',open)};
+const toggleM=(b,force)=>{
+  const nx=b.nextElementSibling,isOpen=nx&&nx.classList.contains('mp');
+  if(isOpen&&force!==true){nx.remove();setOpen(b,false);return}
+  if(!isOpen){b.after(mPanel(b.dataset.k));setOpen(b,true)}
+};
+const mode=()=>{
+  $$('.mp',svl).forEach(x=>x.remove());
+  if(mq.matches){panel.hidden=true;$$('.svc',svl).forEach(b=>setOpen(b,false))}
+  else{panel.hidden=false;cat.appendChild(panel);show(curK);$$('.svc',svl).forEach(b=>b.removeAttribute('aria-expanded'))}
+};
+window.openSvc=k=>{curK=k;if(mq.matches){const b=$('#tab-'+k);if(b)toggleM(b,true)}else show(k)};
+svl.addEventListener('click',e=>{
+  const b=e.target.closest('.svc');if(!b)return;
+  e.preventDefault();
+  if(mq.matches){toggleM(b);return}
+  curK=b.dataset.k;show(curK);
+});
+mq.addEventListener('change',mode);
+svl.addEventListener('keydown',e=>{if(mq.matches||(e.key!=='ArrowDown'&&e.key!=='ArrowUp'))return;e.preventDefault();const b=$$('.svc',svl),i=b.indexOf(document.activeElement);if(i<0)return;const n=b[(i+(e.key==='ArrowDown'?1:b.length-1))%b.length];n.focus();curK=n.dataset.k;show(curK)});
+rg.addEventListener('input',()=>ba.style.setProperty('--x',rg.value+'%'));
+show('drywall');mode();
+
+
+/* ---------- do jeito certo ---------- */
+const N='#13294B',RD='#D93A22',GR='#0F7D43';
+const chk=(x,y)=>`<circle cx="${x}" cy="${y}" r="10" fill="${GR}"/><path d="M${x-4.5} ${y}l3 3.2 6-6.4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const xx=(x,y)=>`<circle cx="${x}" cy="${y}" r="10" fill="${RD}"/><path d="M${x-4} ${y-4}l8 8m0-8l-8 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>`;
+const D={
+  prazo(){
+    let b=`<rect x="40" y="14" width="120" height="84" rx="4" fill="#fff" stroke="${N}" stroke-width="2"/><rect x="40" y="14" width="120" height="16" rx="3" fill="${N}"/>`;
+    for(let c=1;c<5;c++)b+=`<line x1="${40+c*24}" y1="30" x2="${40+c*24}" y2="98" stroke="#D5DCE6"/>`;
+    for(let r=1;r<3;r++)b+=`<line x1="40" y1="${30+r*22.7}" x2="160" y2="${30+r*22.7}" stroke="#D5DCE6"/>`;
+    return [b,`<path d="M50 64H192" stroke="${RD}" stroke-width="7" stroke-linecap="round"/><path d="M186 57l9 7-9 7" fill="none" stroke="${RD}" stroke-width="3"/>`+xx(24,24),`<path d="M50 64H124" stroke="${GR}" stroke-width="7" stroke-linecap="round"/><path d="M50 41H90" stroke="#9DB4D8" stroke-width="7" stroke-linecap="round"/><path d="M96 87H150" stroke="#9DB4D8" stroke-width="7" stroke-linecap="round"/>`+chk(176,24)];
+  },
+  vinil(){
+    let b='<rect x="10" y="80" width="180" height="20" fill="#C9CDD3"/>',t='';
+    for(let x=12;x<190;x+=38)t+=`<rect x="${x}" y="68" width="34" height="12" fill="#D8C9B0"/>`;
+    b+=t;let w='M10 62';for(let g=48;g<190;g+=38)w+=` L${g-6} 62 Q${g} 72 ${g+6} 62`;w+=' L190 62';
+    return [b,`<path d="${w}" fill="none" stroke="#8E8478" stroke-width="5"/><circle cx="48" cy="66" r="9" fill="none" stroke="${RD}" stroke-width="2"/><circle cx="124" cy="66" r="9" fill="none" stroke="${RD}" stroke-width="2"/>`+xx(176,24),`<rect x="10" y="60" width="180" height="8" fill="#B7BCC4"/><path d="M10 56H190" stroke="#8E8478" stroke-width="5"/>`+chk(176,24)];
+  },
+  lam(){
+    const b='<rect x="10" y="82" width="180" height="16" fill="#C9CDD3"/>';
+    const pl=y=>`<rect x="24" y="${y}" width="152" height="14" rx="2" fill="#C79D6E"/><line x1="90" y1="${y}" x2="90" y2="${y+14}" stroke="#93704C"/>`;
+    return [b,pl(68)+[12,20,28].map(r=>`<path d="M${100-r} ${58-r*.2} A${r} ${r} 0 0 1 ${100+r} ${58-r*.2}" fill="none" stroke="${RD}" stroke-width="2.2" opacity="${1-r/40}"/>`).join('')+xx(24,24),`<rect x="24" y="74" width="152" height="8" fill="#6F8FB8"/>`+[...Array(19)].map((_,i)=>`<circle cx="${30+i*8}" cy="78" r="1.4" fill="#DCE6F2"/>`).join('')+pl(60)+chk(176,24)];
+  },
+  trinca(){
+    let b=`<rect x="22" y="12" width="78" height="88" fill="#EEF0F3" stroke="${N}" stroke-width="1.5"/><rect x="100" y="12" width="78" height="88" fill="#EEF0F3" stroke="${N}" stroke-width="1.5"/>`;
+    for(let y=22;y<100;y+=19)b+=`<circle cx="93" cy="${y}" r="1.8" fill="${N}"/><circle cx="107" cy="${y}" r="1.8" fill="${N}"/>`;
+    return [b,`<path d="M100 12l5 11-7 10 6 12-5 10 7 13-6 11 4 11" fill="none" stroke="${RD}" stroke-width="2.4"/>`+xx(24,24),`<rect x="84" y="12" width="32" height="88" fill="#F8F9FB"/><rect x="93" y="12" width="14" height="88" fill="#fff" stroke="#DCE0E5"/>`+chk(176,24)];
+  },
+  tv(){
+    let b=`<rect x="22" y="10" width="156" height="92" fill="#F7F8FA" stroke="${N}" stroke-width="1.5"/>`;
+    [48,100,152].forEach(x=>{b+=`<line x1="${x}" y1="10" x2="${x}" y2="102" stroke="#9AA3AD" stroke-dasharray="4 4"/>`});
+    return [b,`<g transform="rotate(9 100 52)"><rect x="62" y="30" width="76" height="44" rx="2" fill="${N}"/></g><path d="M132 82v14m-5-5l5 6 5-6" fill="none" stroke="${RD}" stroke-width="2.4"/>`+xx(24,24),`<rect x="44" y="34" width="112" height="22" fill="#B9875E" opacity=".45" stroke="#8E5E3B" stroke-dasharray="4 3"/><rect x="62" y="28" width="76" height="44" rx="2" fill="${N}"/>`+chk(176,24)];
+  }
+};
+$$('#pcs svg[data-d]').forEach(sv=>{const [b,w,r]=D[sv.dataset.d]();sv.innerHTML=b+`<g class="w">${w}</g><g class="r">${r}</g>`});
+const jc=$('#do-jeito-certo'),swW=$('#swW'),swR=$('#swR');
+let jcTouched=false;
+const setJ=ok=>{jc.classList.toggle('ok',ok);swW.setAttribute('aria-pressed',!ok);swR.setAttribute('aria-pressed',ok)};
+/* carrossel no celular: passa sozinho a cada 4 s enquanto a seção está na tela */
+const pcs=$('#pcs'),cards=$$('.pc',pcs);
+let auto=null,jcVis=false,pauseUntil=0;
+const curCard=()=>{let b=0,d=1e9;cards.forEach((c,i)=>{const x=Math.abs(c.offsetLeft-(pcs.clientWidth-c.offsetWidth)/2-pcs.scrollLeft);if(x<d){d=x;b=i}});return b};
+const goCard=i=>{const c=cards[i];pcs.scrollTo({left:c.offsetLeft-(pcs.clientWidth-c.offsetWidth)/2,behavior:reduce?'auto':'smooth'})};
+const tick4=()=>{if(!jcVis||Date.now()<pauseUntil||pcs.scrollWidth<=pcs.clientWidth+4)return;goCard((curCard()+1)%cards.length)};
+const startAuto=(fromStart)=>{clearInterval(auto);if(fromStart&&pcs.scrollWidth>pcs.clientWidth+4)goCard(0);pauseUntil=0;auto=setInterval(tick4,4000)};
+['pointerdown','touchstart','wheel'].forEach(ev=>pcs.addEventListener(ev,()=>{pauseUntil=Date.now()+8000},{passive:true}));
+swW.addEventListener('click',()=>{jcTouched=true;setJ(false);startAuto(true)});
+swR.addEventListener('click',()=>{jcTouched=true;setJ(true);startAuto(true)});
+if('IntersectionObserver' in window){
+  let first=true;
+  const jo=new IntersectionObserver(es=>{jcVis=es[0].isIntersecting;if(jcVis&&first){first=false;setTimeout(()=>{if(!jcTouched)setJ(true)},reduce?0:1400);startAuto(false)}},{threshold:.35});
+  jo.observe(pcs);
+}
+
+
+
+/* ---------- carrossel com destaque no centro (obras e depoimentos) ---------- */
+function carousel(root,o){
+  const vp=$('.cv',root),dots=$('.cdots',root);let sl=[],cur=0,vis=false,hover=false,pause=0;
+  const refresh=()=>{
+    sl=$$('.cs',vp);cur=Math.min(cur,Math.max(0,sl.length-1));
+    dots.innerHTML=sl.map((_,i)=>`<button type="button" aria-label="Ir para ${i+1} de ${sl.length}"></button>`).join('');
+    layout();
+  };
+  const layout=()=>{
+    const W=vp.clientWidth,mob=innerWidth<=720,w=Math.round(W*(mob?o.wM:o.wD));
+    sl.forEach(s=>{s.style.width=w+'px';s.style.height='auto'});
+    let h=0;sl.forEach(s=>{h=Math.max(h,s.offsetHeight)});
+    sl.forEach(s=>{s.style.height=h+'px'});
+    vp.style.height=(h+56)+'px';
+    pos();
+  };
+  const pos=()=>{
+    const W=vp.clientWidth,mob=innerWidth<=720,w=Math.round(W*(mob?o.wM:o.wD)),st=W*(mob?o.sM:o.sD),n=sl.length;
+    sl.forEach((s,i)=>{
+      let d=i-cur;if(d>n/2)d-=n;if(d<-n/2)d+=n;if(n===2&&d===-1&&i>cur)d=1;
+      const ad=Math.abs(d);
+      s.style.transform=`translateX(${((W-w)/2+d*st).toFixed(1)}px) scale(${d===0?o.big:o.side})`;
+      s.style.opacity=ad===0?1:ad===1?(mob?.4:.7):0;
+      s.style.zIndex=10-ad;s.style.pointerEvents=ad>1?'none':'';
+      s.classList.toggle('on',d===0);s.setAttribute('aria-hidden',d!==0);
+    });
+    $$('button',dots).forEach((b,i)=>b.setAttribute('aria-current',i===cur));
+  };
+  const go=i=>{if(!sl.length)return;cur=(i+sl.length)%sl.length;pos();if(o.onChange)o.onChange(cur)};
+  const hold=()=>{pause=Date.now()+6000};
+  $('.cp',root).addEventListener('click',()=>{hold();go(cur-1)});
+  $('.cn',root).addEventListener('click',()=>{hold();go(cur+1)});
+  dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b){hold();go($$('button',dots).indexOf(b))}});
+  let x0=null,moved=false;
+  vp.addEventListener('pointerdown',e=>{x0=e.clientX;moved=false;hold()});
+  vp.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40){moved=true;go(cur+(dx<0?1:-1))}});
+  vp.addEventListener('click',e=>{if(moved){moved=false;return}const s=e.target.closest('.cs');if(!s)return;const i=sl.indexOf(s);if(i!==cur){e.preventDefault();hold();go(i)}else if(o.onOpen)o.onOpen(cur,e)},true);
+  root.addEventListener('mouseenter',()=>{hover=true});root.addEventListener('mouseleave',()=>{hover=false});
+  if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:.3}).observe(root);
+  if(!reduce)setInterval(()=>{if(vis&&!hover&&Date.now()>pause&&sl.length>1)go(cur+1)},3000);
+  addEventListener('resize',layout);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
+  addEventListener('load',layout);
+  refresh();
+  return {refresh,go,get cur(){return cur},set:(i)=>{cur=i}};
+}
+
+/* serviços realizados */
+{
+  const OB=[
+    {f:'forro-drywall.jpg',c:'drywall',t:'Forro em drywall',d:'Da estrutura metálica ao forro com juntas tratadas.'},
+    {f:'churrasqueira-drywall.jpg',c:'drywall',t:'Churrasqueira revestida em drywall',d:'Tijolo aparente e fiação exposta viraram uma área limpa e moderna.'},
+    {f:'piso-vinilico.jpg',c:'pisos',t:'Piso vinílico',d:'Contrapiso preparado e vinílico amadeirado com rodapé.'},
+    {f:'apartamento-completo.jpg',c:'drywall pisos',t:'Apartamento completo',d:'Forro com sanca iluminada, paredes e piso.'},
+    {f:'forro-parede-drywall.jpg',c:'drywall',t:'Forro e parede em drywall',d:'Obra em execução. A imagem do depois é uma simulação do acabamento.'},
+    {f:'parede-drywall-loja.jpg',c:'drywall',t:'Parede em drywall em loja',d:'Obra em execução. A imagem do depois é uma simulação do acabamento.'}
+  ];
+  const root=$('#carO'),vp=$('.cv',root),lb=$('#lb'),lbImg=$('#lbImg'),lbCap=$('#lbCap');
+  let list=OB.slice(),car;
+  const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const render=()=>{vp.innerHTML=list.map(o=>`<div class="cs"><figure class="ocs"><button type="button" class="oimg" aria-label="Ampliar: ${esc(o.t)}"><img src="obras/${o.f}" alt="${esc(o.t)}"></button><figcaption><b>${esc(o.t)}</b><span>${esc(o.d)}</span></figcaption></figure></div>`).join('')};
+  const fillLb=()=>{const o=list[car.cur];lbImg.src='obras/'+o.f;lbImg.alt=o.t;lbCap.innerHTML='';const b=document.createElement('b');b.textContent=o.t;const sp=document.createElement('span');sp.textContent=o.d;lbCap.append(b,sp)};
+  render();
+  car=carousel(root,{wD:.5,sD:.53,wM:.86,sM:.9,big:1.06,side:.84,onOpen:()=>{fillLb();try{lb.showModal()}catch(e){lb.setAttribute('open','')}},onChange:()=>{if(lb.open)fillLb()}});
+  $$('img',vp).forEach(im=>im.addEventListener('load',()=>dispatchEvent(new Event('resize')),{once:true}));
+  $$('#flt button').forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.f;$$('#flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    list=OB.filter(o=>f==='todos'||o.c.split(' ').includes(f));car.set(0);render();car.refresh();
+  }));
+  $('#lbX').addEventListener('click',()=>lb.close());
+  $('#lbP').addEventListener('click',()=>car.go(car.cur-1));
+  $('#lbN').addEventListener('click',()=>car.go(car.cur+1));
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close()});
+  lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')car.go(car.cur-1);if(e.key==='ArrowRight')car.go(car.cur+1)});
+}
+
+/* depoimentos */
+$$('.stars').forEach(e=>{e.innerHTML='<svg><use href="#star"/></svg>'.repeat(5)});
+carousel($('#carD'),{wD:.34,sD:.355,wM:.86,sM:.9,big:1.06,side:.88});
+
+/* ---------- laminado ou vinílico ---------- */
+const swatch=(tn,ed,seedv)=>{seed=seedv;let o='';for(let y=0;y<100;y+=20){let x=-rnd()*90;while(x<260){const w=70+rnd()*80;o+=`<rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="20" fill="${tn[Math.floor(rnd()*4)]}" stroke="${ed}" stroke-width=".8"/>`;for(let k=0;k<3;k++){const gy=y+4+rnd()*12;o+=`<path d="M${(x+4).toFixed(1)} ${gy.toFixed(1)}q${(w/2).toFixed(1)} ${(rnd()*3-1.5).toFixed(1)} ${(w-8).toFixed(1)} 0" stroke="${ed}" stroke-width=".5" fill="none" opacity=".45"/>`}x+=w}}return o};
+$('[data-sw=lam]').innerHTML=swatch(LAM,'#93704C',5);
+$('[data-sw=vin]').innerHTML=swatch(VIN,'#857C70',9);
+const RM={
+  quarto:['y','y','<b>Quarto:</b> os dois funcionam. O laminado sai mais em conta; o vinílico é mais silencioso.'],
+  sala:['y','y','<b>Sala:</b> os dois funcionam. Se o apartamento tem vizinho embaixo, o vinílico abafa melhor a pisada.'],
+  escritorio:['y','y','<b>Escritório:</b> os dois aguentam cadeira e circulação. O laminado costuma sair mais em conta.'],
+  cozinha:['n','y','<b>Cozinha:</b> vinílico. O laminado não combina com a água que sempre respinga na cozinha.'],
+  lavanderia:['n','y','<b>Lavanderia:</b> vinílico, que aguenta a umidade do dia a dia.'],
+  banheiro:['n','p','<b>Banheiro:</b> nenhum dos dois vai dentro do box. Fora dele, só o vinílico.']
+};
+const BT={y:'Indicado',n:'Não indicado',p:'Só fora do box'};
+const setRoom=r=>{
+  const [l,v,t]=RM[r];
+  [['L',l],['V',v]].forEach(([k,st])=>{const b=$('#bdg'+k),a=$('#amo'+k);b.className='bdg '+st;b.textContent=BT[st];a.classList.toggle('no',st==='n');a.classList.toggle('yes',st!=='n')});
+  $('#vd').innerHTML=t;
+  $$('.rooms button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===r));
+};
+$$('.rooms button').forEach(b=>b.addEventListener('click',()=>setRoom(b.dataset.r)));
+setRoom('sala');
+const pisos=$('#pisos');
+if('IntersectionObserver' in window&&!reduce){const po=new IntersectionObserver(es=>{if(es[0].isIntersecting){pisos.classList.add('in');po.disconnect()}},{threshold:.25});po.observe($('.pis'))}else pisos.classList.add('in');
+
+
+/* soluções levam ao antes e depois do serviço */
+$$('.sol').forEach(a=>a.addEventListener('click',()=>{const k=a.dataset.k;if(k)openSvc(k)}));
+
+/* ---------- menu e rolagem ---------- */
+const mn=$('#mn'),nav=$('#nav');
+mn.addEventListener('click',()=>{const o=nav.classList.toggle('open');mn.setAttribute('aria-expanded',o);mn.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mn.setAttribute('aria-expanded','false')}));
+/* a obra muda já no primeiro giro do mouse; as etapas finais acontecem com a cena parada na tela; o botão verde vem depois */
+let stepPx=150,pin=400;
+const fab=$('.fab'),hbtn=$('.hdin .btn.sm');
+const size=()=>{
+  if(reduce)return;
+  stepPx=Math.round(Math.min(170,Math.max(110,innerHeight*.17)));
+  obra.style.height=Math.round($('.stick',obra).offsetHeight+3*stepPx+innerHeight*.15)+'px';
+  pin=Math.max(120,obra.getBoundingClientRect().top+scrollY-72);
+};
+const onScroll=()=>{
+  const inObra=obra.getBoundingClientRect().bottom>innerHeight*.75;fab.classList.toggle('hid',inObra);hbtn.classList.toggle('hid',inObra);
+  if(reduce)return;
+  const y=scrollY,h=pin/2;
+  setStep(y<30?0:y<h?1:y<pin?2:Math.min(5,3+Math.floor((y-pin)/stepPx)));
+};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{size();onScroll()});size();onScroll();
+
+/* ---------- orçamento ---------- */
+const f=$('#orc'),out=$('#msg'),send=$('#send'),cp=$('#copy');
+const lista=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+const upd=()=>{
+  const n=$('#nome').value.trim(),sv=$$('input[name=sv]:checked',f).map(i=>i.value),m=$('#m2').value,l=$('#local').value.trim(),pz=$('#prazo').value,d=$('#det').value.trim();
+  let t='Olá, Mafra! '+(n?'Sou '+n+'. ':'')+'Quero um orçamento'+(sv.length?' de '+lista(sv):'')+'.';
+  if(m)t+='\nMetragem aproximada: '+m+' m²';
+  if(l)t+='\nLocal: '+l;
+  if(pz)t+='\nQuando: '+pz;
+  if(d)t+='\nDetalhes: '+d;
+  out.textContent=t;send.href=wa(t);cp.textContent='Copiar texto';
+};
+f.addEventListener('input',upd);f.addEventListener('change',upd);f.addEventListener('submit',e=>e.preventDefault());
+cp.addEventListener('click',()=>{try{navigator.clipboard.writeText(out.textContent).then(()=>{cp.textContent='Copiado'},()=>{cp.textContent='Não deu para copiar'})}catch(e){cp.textContent='Não deu para copiar'}});
+upd();
+}
+</script>
+</body>
+</html>
