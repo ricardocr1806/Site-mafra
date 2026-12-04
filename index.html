@@ -58,6 +58,9 @@ svg{max-width:100%}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end}
 .hero h1{font-size:clamp(36px,5vw,60px);color:#fff}
 .hero p{color:#C9D4E4;font-size:19px}
+.hbt{display:none}
+@media (max-width:980px){.hbt{display:block;margin-top:4px}.hbt .btn{width:100%}}
+@media (min-width:981px){.nav a[href="#orcamento"]{display:none}}
 .hcta{background:var(--nv);padding:8px max(5vw,16px) clamp(48px,6vw,80px)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .obra{background:var(--nv);color:#fff;height:440vh;position:relative}
@@ -406,6 +409,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hd);box-
       <h1>Parede, teto, drywall e piso com acabamentos que dão orgulho de mostrar.</h1>
     </div>
     <p>Drywall, forros com sanca, fachadas em Glasroc X, pisos laminado e vinílico e reparos. Prazo por escrito e cada etapa feita do jeito certo.</p>
+    <div class="hbt"><a class="btn g wa" href="https://wa.me/554333395705" data-msg="Olá! Vim pelo site da Mafra e quero um orçamento."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Pedir orçamento pelo WhatsApp</a></div>
   </div>
 </section>
 
@@ -1096,6 +1100,7 @@ const onScroll=()=>{
   const y=scrollY,h=pin/2;
   setStep(y<30?0:y<h?1:y<pin?2:Math.min(5,3+Math.floor((y-pin)/stepPx)));
 };
+if('IntersectionObserver' in window){new IntersectionObserver(e=>fab.classList.toggle('hid',e[0].isIntersecting)).observe($('.hbt'))}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{size();onScroll()});size();onScroll();
 
 /* ---------- orçamento ---------- */
