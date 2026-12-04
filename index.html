@@ -1082,7 +1082,7 @@ $$('.sol').forEach(a=>a.addEventListener('click',()=>{const k=a.dataset.k;if(k)o
 const mn=$('#mn'),nav=$('#nav');
 mn.addEventListener('click',()=>{const o=nav.classList.toggle('open');mn.setAttribute('aria-expanded',o);mn.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
 $$('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mn.setAttribute('aria-expanded','false')}));
-/* a obra muda já no primeiro giro do mouse; as etapas finais acontecem com a cena parada na tela; o botão verde vem depois */
+/* a obra muda já no primeiro giro do mouse; as etapas finais acontecem com a cena parada na tela; o botão verde fica visível desde a abertura */
 let stepPx=150,pin=400;
 const fab=$('.fab'),hbtn=$('.hdin .btn.sm');
 const size=()=>{
@@ -1092,7 +1092,6 @@ const size=()=>{
   pin=Math.max(120,obra.getBoundingClientRect().top+scrollY-72);
 };
 const onScroll=()=>{
-  const inObra=obra.getBoundingClientRect().bottom>innerHeight*.75;fab.classList.toggle('hid',inObra);hbtn.classList.toggle('hid',inObra);
   if(reduce)return;
   const y=scrollY,h=pin/2;
   setStep(y<30?0:y<h?1:y<pin?2:Math.min(5,3+Math.floor((y-pin)/stepPx)));
